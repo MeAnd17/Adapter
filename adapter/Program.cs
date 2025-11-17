@@ -8,8 +8,8 @@ class Program
         {
             IdSolicitud = "SOL-001",
             NombreRemitente = "Tienda X",
-            DireccionRemitente = "Av. Siempre Viva 123",
-            NombreDestinatario = "Juan Pérez",
+            DireccionRemitente = "Av. Callao 123",
+            NombreDestinatario = "Carlitos Sanchez",
             DireccionDestinatario = "Calle Falsa 456",
             PesoKg = 2.5m,
             MontoAsegurado = 150.00m
